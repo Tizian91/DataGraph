@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# Build artifacts copied into the package folder
+datagraph/_internal/
+datagraph/*.exe
+
+# User exports
+Exports/
