@@ -105,3 +105,7 @@ datagraph/
 examples/               Beispieldiagramme
 tests/                  Tests
 ```
+
+## Lizenz
+
+[MIT](LICENSE)
